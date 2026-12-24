@@ -2,6 +2,8 @@
 
 Aplicación de Android para escribir notas y encontrarlas rápido. Está hecha en Kotlin y las notas se guardan en el móvil.
 
+![Tres pantallas de AppNotas: la lista de notas, una nota abierta y la lista en modo oscuro](capturas.png)
+
 ## Qué hace
 
 - **Escribir y cambiar notas**, cada una con su categoría: Personal, Estudios, Trabajo o Ideas.
@@ -35,7 +37,7 @@ Kotlin, SQLite, RecyclerView y Material Design 3. Pruebas con JUnit y Espresso. 
 ## Pruebas
 
 - `app/src/test`: el buscador, los filtros y las fechas. No necesitan móvil.
-- `app/src/androidTest`: la base de datos y el uso completo de la aplicación, en un móvil o emulador. Usan una base de datos aparte, así que no tocan tus notas.
+- `app/src/androidTest`: la base de datos y el uso completo de la aplicación, en un móvil o emulador. Usan una base de datos aparte, así que no tocan tus notas. Android Studio desinstala la aplicación al terminarlas: ejecútalas en un emulador, no en el móvil donde guardes tus notas.
 
 ## Autor
 
