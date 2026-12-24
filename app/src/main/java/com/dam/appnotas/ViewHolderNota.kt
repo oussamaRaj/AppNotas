@@ -44,7 +44,12 @@ class ViewHolderNota(itemView: View) : RecyclerView.ViewHolder(itemView) {
                 R.string.fecha_hoy, DateFormat.getTimeFormat(contexto).format(Date(momento))
             )
             1 -> contexto.getString(R.string.fecha_ayer)
-            else -> SimpleDateFormat("d MMM", Locale.getDefault()).format(Date(momento))
+            else -> SimpleDateFormat("d MMM", ESPANOL).format(Date(momento))
         }
+    }
+
+    private companion object {
+        // La aplicación solo está en español, así que los meses también
+        val ESPANOL: Locale = Locale.forLanguageTag("es-ES")
     }
 }
