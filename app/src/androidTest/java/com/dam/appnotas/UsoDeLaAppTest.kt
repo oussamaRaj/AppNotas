@@ -17,6 +17,7 @@ import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.After
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -91,7 +92,7 @@ class UsoDeLaAppTest {
         esperarQueAparezca("Importante")
         onView(withText("Importante")).perform(click())
         onView(withId(R.id.accionBorrar)).perform(click())
-        esperarQueDesaparezca("Importante")
+        assertTrue(BaseNotas(contexto).use { it.todas() }.isEmpty())
 
         onView(withText(R.string.deshacer)).perform(click())
         esperarQueAparezca("Importante")

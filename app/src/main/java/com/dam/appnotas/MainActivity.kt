@@ -183,7 +183,7 @@ class MainActivity : AppCompatActivity() {
     private fun borrar(nota: Nota) {
         base.borrar(nota.id)
         cargar()
-        Snackbar.make(botonNueva, R.string.nota_borrada, Snackbar.LENGTH_LONG)
+        Snackbar.make(botonNueva, R.string.nota_borrada, TIEMPO_DESHACER)
             .setAnchorView(botonNueva)
             .setAction(R.string.deshacer) {
                 base.guardar(nota)
@@ -216,5 +216,6 @@ class MainActivity : AppCompatActivity() {
 
     private companion object {
         const val CATEGORIA = "categoria"
+        const val TIEMPO_DESHACER = 7_000 // milisegundos
     }
 }
