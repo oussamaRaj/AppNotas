@@ -1,0 +1,46 @@
+<!-- Dos notas de papel y un lápiz -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="136dp"
+    android:viewportWidth="160"
+    android:viewportHeight="136">
+    <group
+        android:pivotX="66"
+        android:pivotY="70"
+        android:rotation="-8">
+        <path
+            android:fillColor="@color/menta_fuerte"
+            android:pathData="M32,24h60a8,8 0 0 1 8,8v76a8,8 0 0 1 -8,8h-60a8,8 0 0 1 -8,-8v-76a8,8 0 0 1 8,-8z" />
+    </group>
+    <path
+        android:fillColor="@color/papel"
+        android:pathData="M60,18h48l22,22v70a8,8 0 0 1 -8,8h-62a8,8 0 0 1 -8,-8v-84a8,8 0 0 1 8,-8z"
+        android:strokeWidth="3"
+        android:strokeColor="@color/verde"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@color/menta_fuerte"
+        android:pathData="M108,18v16a6,6 0 0 0 6,6h16z"
+        android:strokeWidth="3"
+        android:strokeColor="@color/verde"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M66,58h38M66,74h48M66,90h26"
+        android:strokeWidth="4"
+        android:strokeColor="@color/verde"
+        android:strokeLineCap="round" />
+    <group
+        android:pivotX="122"
+        android:pivotY="98"
+        android:rotation="42">
+        <path
+            android:fillColor="@color/naranja"
+            android:pathData="M115,64h14v46h-14z" />
+        <path
+            android:fillColor="@color/verde"
+            android:pathData="M115,110h14l-7,13z" />
+        <path
+            android:fillColor="@color/tinta"
+            android:pathData="M118,58h8a3,3 0 0 1 3,3v5h-14v-5a3,3 0 0 1 3,-3z" />
+    </group>
+</vector>

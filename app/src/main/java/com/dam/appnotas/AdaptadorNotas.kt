@@ -1,47 +1,29 @@
 package com.dam.appnotas
 
 import android.view.LayoutInflater
-import android.view.View
 import android.view.ViewGroup
-import androidx.recyclerview.widget.RecyclerView
+import androidx.recyclerview.widget.DiffUtil
+import androidx.recyclerview.widget.ListAdapter
 
-class AdaptadorNotas : RecyclerView.Adapter<ViewHolderNota>() {
-    private var notas: MutableList<Notas> = mutableListOf()
+/** Pinta las notas en la lista. ListAdapter calcula qué ha cambiado y solo anima eso. */
+class AdaptadorNotas(private val alPulsar: (Nota) -> Unit) :
+    ListAdapter<Nota, ViewHolderNota>(Diferencias) {
 
-    override fun onCreateViewHolder(
-        parent: ViewGroup,
-        viewType: Int
-    ): ViewHolderNota {
-        val vista: View = LayoutInflater.from(parent.context).inflate(R.layout.fila_nota, parent, false)
-        val viewHolder = ViewHolderNota(vista)
-        return viewHolder
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolderNota {
+        val vista = LayoutInflater.from(parent.context).inflate(R.layout.fila_nota, parent, false)
+        return ViewHolderNota(vista)
     }
 
     override fun onBindViewHolder(holder: ViewHolderNota, position: Int) {
-        val nota: Notas = this.notas[position]
-        holder.textViewTitulo.text = nota.titulo
-        holder.textViewDescripcion.text = nota.descripcion
-        holder.menuNota.setOnMenuItemClickListener {
-            when (it.itemId) {
-                R.id.action_borrar -> {
-                    notas.remove(nota)
-                    notifyDataSetChanged()
-                    true
-                }
-                else -> {
-                    true
-                }
-            }
-        }
+        val nota = getItem(position)
+        holder.mostrar(nota)
+        holder.itemView.setOnClickListener { alPulsar(nota) }
     }
 
-    override fun getItemCount(): Int {
-        return this.notas.size
-    }
+    fun notaEn(posicion: Int): Nota = getItem(posicion)
 
-    // NUEVO: la lista es privada, así que el adaptador debe ofrecer cómo añadir
-    fun anadirNota(nota: Notas) {
-        notas.add(nota)
-        notifyItemInserted(notas.size - 1)
+    private object Diferencias : DiffUtil.ItemCallback<Nota>() {
+        override fun areItemsTheSame(oldItem: Nota, newItem: Nota) = oldItem.id == newItem.id
+        override fun areContentsTheSame(oldItem: Nota, newItem: Nota) = oldItem == newItem
     }
 }

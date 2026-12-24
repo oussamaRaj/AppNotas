@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde">#7FD1B5</color>
+    <color name="sobre_verde">#06291F</color>
+    <color name="cabecera">#0B3A2D</color>
+    <color name="cabecera_suave">#A9CDBF</color>
+    <color name="menta">#17332A</color>
+    <color name="menta_fuerte">#1F4A3C</color>
+    <color name="fondo">#0A1814</color>
+    <color name="papel">#13241E</color>
+    <color name="tinta">#E6F0EC</color>
+    <color name="tinta_suave">#A9BDB6</color>
+    <color name="linea">#25403A</color>
+    <color name="borde">#6F857E</color>
+    <color name="error">#FFB4A9</color>
+
+    <color name="aviso">#1F4A3C</color>
+    <color name="borrar_fondo">#55201A</color>
+    <color name="borrar_tinta">#FFB4A9</color>
+
+    <color name="personal_fondo">#1C4236</color>
+    <color name="personal_tinta">#BFE6D7</color>
+    <color name="estudios_fondo">#4A2C14</color>
+    <color name="estudios_tinta">#FFCDA6</color>
+    <color name="trabajo_fondo">#1E3452</color>
+    <color name="trabajo_tinta">#C6DAF5</color>
+    <color name="ideas_fondo">#403610</color>
+    <color name="ideas_tinta">#F1DF9A</color>
+</resources>

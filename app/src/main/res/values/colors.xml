@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="noche">#06291F</color>
+    <color name="naranja">#FF9A52</color>
+
+    <color name="verde">#00664F</color>
+    <color name="sobre_verde">#FFFFFF</color>
+    <color name="cabecera">#00664F</color>
+    <color name="cabecera_suave">#CCE5DB</color>
+    <color name="menta">#EAF4F0</color>
+    <color name="menta_fuerte">#CCE5DB</color>
+    <color name="fondo">#F3F8F6</color>
+    <color name="papel">#FFFFFF</color>
+    <color name="tinta">#10211C</color>
+    <color name="tinta_suave">#4B5D57</color>
+    <color name="linea">#DAE5E1</color>
+    <color name="borde">#7F918B</color>
+    <color name="error">#A02318</color>
+
+    <color name="aviso">#06291F</color>
+    <color name="borrar_fondo">#F7DAD6</color>
+    <color name="borrar_tinta">#A02318</color>
+
+    <color name="personal_fondo">#DDEFE8</color>
+    <color name="personal_tinta">#004D3B</color>
+    <color name="estudios_fondo">#FFE6D3</color>
+    <color name="estudios_tinta">#7A3A08</color>
+    <color name="trabajo_fondo">#DFE9F7</color>
+    <color name="trabajo_tinta">#1F4272</color>
+    <color name="ideas_fondo">#F7EDC4</color>
+    <color name="ideas_tinta">#5F4B00</color>
 </resources>

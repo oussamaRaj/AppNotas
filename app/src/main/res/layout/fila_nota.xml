@@ -1,59 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Material3.CardView.Outlined"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    xmlns:card_view="http://schemas.android.com/apk/res-auto">
+    android:layout_margin="6dp"
+    app:cardBackgroundColor="@color/papel"
+    app:cardCornerRadius="@dimen/esquina_tarjeta"
+    app:strokeColor="@color/linea"
+    app:strokeWidth="1dp">
 
-
-
-
-    <androidx.cardview.widget.CardView
-        android:id="@+id/cardViewNota"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_margin="8dp"
-        android:elevation="10dp"
         android:orientation="vertical"
-        card_view:cardBackgroundColor="@color/white"
-        card_view:cardCornerRadius="10dp"
-        card_view:layout_constraintTop_toTopOf="parent"
-        card_view:layout_constraintStart_toStartOf="parent">
+        android:padding="16dp">
 
+        <TextView
+            android:id="@+id/filaTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAppearance="@style/Texto.Seccion"
+            android:textSize="18sp"
+            tools:text="Examen de Acceso a Datos" />
 
-
+        <TextView
+            android:id="@+id/filaTexto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lineSpacingMultiplier="1.1"
+            android:maxLines="3"
+            android:textAppearance="@style/Texto.Cuerpo"
+            android:textSize="15sp"
+            tools:text="Repasar JDBC, transacciones y el patrón DAO." />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            card_view:layout_constraintTop_toTopOf="parent">
-
-            <androidx.appcompat.widget.Toolbar
-                android:id="@+id/tbNota"
-                android:layout_height="wrap_content"
-                android:layout_width="match_parent"
-                android:minHeight="?attr/actionBarSize"
-                android:theme="@style/ThemeOverlay.AppCompat.ActionBar"/>
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
 
             <TextView
-                android:id="@+id/filaTituloNota"
+                android:id="@+id/filaCategoria"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                android:text="Titulo Nota"
-                android:textSize="30sp"
-                android:textStyle="bold" />
+                android:background="@drawable/fondo_etiqueta"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textAppearance="@style/Texto.Etiqueta"
+                tools:text="@string/categoria_estudios" />
 
             <TextView
-                android:id="@+id/filaDescNota"
-                android:layout_width="wrap_content"
+                android:id="@+id/filaFecha"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                android:text="descripción de la nota"
-                android:textSize="15sp" />
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto.Cuerpo"
+                android:textSize="14sp"
+                tools:text="Hoy, 17:30" />
+
+            <ImageView
+                android:id="@+id/filaFijada"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@string/nota_fijada"
+                android:src="@drawable/ic_fijada"
+                app:tint="@color/verde" />
         </LinearLayout>
-    </androidx.cardview.widget.CardView>
-</androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

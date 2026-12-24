@@ -22,8 +22,9 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".AddNotaActivity"
-            android:exported="false" />
+            android:name=".EditarNotaActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

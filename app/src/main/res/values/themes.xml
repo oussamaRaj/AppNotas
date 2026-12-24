@@ -1,9 +1,113 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.AppNotas" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- El modo oscuro usa este mismo tema: solo cambian los colores (values-night/colors.xml) -->
+    <style name="Theme.AppNotas" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorOnPrimary">@color/sobre_verde</item>
+        <item name="colorPrimaryContainer">@color/menta_fuerte</item>
+        <item name="colorOnPrimaryContainer">@color/tinta</item>
+        <item name="colorSecondary">@color/verde</item>
+        <item name="colorOnSecondary">@color/sobre_verde</item>
+        <item name="colorSecondaryContainer">@color/menta_fuerte</item>
+        <item name="colorOnSecondaryContainer">@color/tinta</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorOnBackground">@color/tinta</item>
+        <item name="colorSurface">@color/papel</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="colorOnSurfaceVariant">@color/tinta_suave</item>
+        <item name="colorSurfaceContainerHigh">@color/papel</item>
+        <item name="colorOutline">@color/borde</item>
+        <item name="colorOutlineVariant">@color/linea</item>
+        <item name="colorError">@color/error</item>
+        <item name="fontFamily">@font/funnel_sans</item>
+        <item name="android:fontFamily">@font/funnel_sans</item>
+        <item name="snackbarStyle">@style/Widget.AppNotas.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.AppNotas.Snackbar.Texto</item>
+        <item name="snackbarButtonStyle">@style/Widget.AppNotas.Snackbar.Boton</item>
     </style>
 
-    <style name="Theme.AppNotas" parent="Base.Theme.AppNotas" />
+    <!-- Textos -->
+    <style name="Texto.Pantalla" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/funnel_display_bold</item>
+        <item name="android:fontFamily">@font/funnel_display_bold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="Texto.Seccion" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/funnel_display_semibold</item>
+        <item name="android:fontFamily">@font/funnel_display_semibold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/tinta</item>
+    </style>
+    <style name="Texto.Cuerpo" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/funnel_sans</item>
+        <item name="android:fontFamily">@font/funnel_sans</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/tinta_suave</item>
+    </style>
+    <style name="Texto.Boton" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/funnel_sans_semibold</item>
+        <item name="android:fontFamily">@font/funnel_sans_semibold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Texto.Etiqueta" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/funnel_sans_semibold</item>
+        <item name="android:fontFamily">@font/funnel_sans_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Texto.Chip" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/funnel_sans_semibold</item>
+        <item name="android:fontFamily">@font/funnel_sans_semibold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- Componentes -->
+    <style name="Forma.AppNotas" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Widget.AppNotas.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">@style/Texto.Chip</item>
+        <item name="android:textColor">@color/chip_texto</item>
+        <item name="chipBackgroundColor">@color/chip_fondo</item>
+        <item name="chipStrokeColor">@color/chip_borde</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="chipStartPadding">8dp</item>
+        <item name="chipEndPadding">8dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+        <item name="shapeAppearance">@style/Forma.AppNotas</item>
+    </style>
+
+    <style name="Widget.AppNotas.Boton" parent="Widget.Material3.Button">
+        <item name="android:textAppearance">@style/Texto.Boton</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="shapeAppearance">@style/Forma.AppNotas</item>
+    </style>
+
+    <style name="Widget.AppNotas.BotonNueva" parent="Widget.Material3.ExtendedFloatingActionButton.Icon.Primary">
+        <item name="android:textAppearance">@style/Texto.Boton</item>
+        <item name="android:textColor">@color/sobre_verde</item>
+        <item name="backgroundTint">@color/verde</item>
+        <item name="iconTint">@color/sobre_verde</item>
+    </style>
+
+    <style name="Widget.AppNotas.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/aviso</item>
+        <item name="actionTextColorAlpha">1</item>
+    </style>
+    <style name="Widget.AppNotas.Snackbar.Texto" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:textColor">@color/blanco</item>
+    </style>
+    <style name="Widget.AppNotas.Snackbar.Boton" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="android:textColor">@color/naranja</item>
+    </style>
 </resources>

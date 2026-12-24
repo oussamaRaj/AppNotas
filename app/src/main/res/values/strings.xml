@@ -1,3 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AppNotas</string>
+
+    <!-- Lista -->
+    <string name="mis_notas">Mis notas</string>
+    <string name="sin_notas">Todavía sin notas</string>
+    <plurals name="total_notas">
+        <item quantity="one">%d nota</item>
+        <item quantity="many">%d notas</item>
+        <item quantity="other">%d notas</item>
+    </plurals>
+    <string name="buscar">Buscar en tus notas</string>
+    <string name="limpiar">Borrar la búsqueda</string>
+    <string name="nueva_nota">Nueva nota</string>
+    <string name="nota_borrada">Nota borrada</string>
+    <string name="deshacer">Deshacer</string>
+    <string name="nota_fijada">Fijada arriba</string>
+    <string name="fecha_hoy">Hoy, %s</string>
+    <string name="fecha_ayer">Ayer</string>
+
+    <!-- Cuando la lista está vacía -->
+    <string name="vacio_titulo">Escribe tu primera nota</string>
+    <string name="vacio_texto">Pulsa Nueva nota para apuntar un examen, una idea o lo que no quieras olvidar.</string>
+    <string name="nada_titulo">No hay notas así</string>
+    <string name="nada_texto">Prueba con otra palabra o mira todas las categorías.</string>
+    <string name="ver_todas">Ver todas las notas</string>
+
+    <!-- Categorías -->
+    <string name="categoria_todas">Todas</string>
+    <string name="categoria_personal">Personal</string>
+    <string name="categoria_estudios">Estudios</string>
+    <string name="categoria_trabajo">Trabajo</string>
+    <string name="categoria_ideas">Ideas</string>
+
+    <!-- Escribir una nota -->
+    <string name="nota_nueva">Nota nueva</string>
+    <string name="editar_nota">Editar nota</string>
+    <string name="titulo">Título</string>
+    <string name="texto">Escribe aquí tu nota</string>
+    <string name="guardar">Guardar</string>
+    <string name="volver">Volver</string>
+    <string name="fijar">Fijar arriba</string>
+    <string name="quitar_fijada">Dejar de fijar</string>
+    <string name="compartir">Compartir</string>
+    <string name="borrar">Borrar</string>
+    <string name="escribe_algo">Escribe un título o un texto</string>
+    <string name="salir_titulo">¿Guardar los cambios?</string>
+    <string name="salir_texto">Si sales sin guardar, perderás lo que has escrito.</string>
+    <string name="descartar">No guardar</string>
+    <string name="seguir">Seguir aquí</string>
 </resources>
