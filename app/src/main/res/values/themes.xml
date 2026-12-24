@@ -19,8 +19,11 @@
         <item name="colorOutline">@color/borde</item>
         <item name="colorOutlineVariant">@color/linea</item>
         <item name="colorError">@color/error</item>
-        <item name="fontFamily">@font/funnel_sans</item>
-        <item name="android:fontFamily">@font/funnel_sans</item>
+        <!-- La letra va en cada estilo de texto: puesta aquí taparía la de los títulos -->
+        <item name="textAppearanceHeadlineSmall">@style/Texto.Seccion</item>
+        <item name="textAppearanceBodyMedium">@style/Texto.Cuerpo</item>
+        <item name="textAppearanceBodyLarge">@style/Texto.Cuerpo</item>
+        <item name="textAppearanceLabelLarge">@style/Texto.Boton</item>
         <item name="snackbarStyle">@style/Widget.AppNotas.Snackbar</item>
         <item name="snackbarTextViewStyle">@style/Widget.AppNotas.Snackbar.Texto</item>
         <item name="snackbarButtonStyle">@style/Widget.AppNotas.Snackbar.Boton</item>

@@ -5,9 +5,10 @@ import android.content.Context
 import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
+import androidx.annotation.VisibleForTesting
 
 /** Guarda las notas en una base de datos SQLite del móvil. */
-class BaseNotas(context: Context, nombre: String? = "notas.db") :
+class BaseNotas(context: Context, nombre: String? = archivo) :
     SQLiteOpenHelper(context, nombre, null, 1) {
 
     override fun onCreate(db: SQLiteDatabase) {
@@ -56,6 +57,12 @@ class BaseNotas(context: Context, nombre: String? = "notas.db") :
 
     fun borrar(id: Long) {
         writableDatabase.delete("notas", "id = ?", arrayOf(id.toString()))
+    }
+
+    companion object {
+        /** Las pruebas usan otro archivo, para no tocar las notas de verdad. */
+        @VisibleForTesting
+        var archivo = "notas.db"
     }
 
     private fun leer(cursor: Cursor) = Nota(
