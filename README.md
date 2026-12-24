@@ -1,24 +1,30 @@
 # AppNotas
 
-Aplicación de Android para escribir notas. La hice en Kotlin para practicar listas y el paso de datos entre pantallas.
+Aplicación de Android para escribir notas y encontrarlas rápido. Está hecha en Kotlin y las notas se guardan en el móvil.
 
 ## Qué hace
 
-- Ver las notas en una lista.
-- Añadir una nota con título y descripción. No deja guardar si falta alguno de los dos.
-- Borrar una nota desde su menú.
+- **Escribir y cambiar notas**, cada una con su categoría: Personal, Estudios, Trabajo o Ideas.
+- **Buscar** sin preocuparse por las tildes ni las mayúsculas: "examen" encuentra "Exámenes".
+- **Filtrar** por categoría y **fijar** arriba las notas importantes.
+- **Borrar** deslizando la nota hacia un lado, con la opción de deshacer.
+- **Compartir** una nota con otra aplicación.
+- **Avisar** si sales con cambios sin guardar.
 
-Las notas se guardan solo mientras la aplicación está abierta. El siguiente paso es guardarlas en una base de datos con Room.
+Tiene modo claro y oscuro, y en pantallas anchas muestra las notas en dos columnas.
 
 ## Tecnologías
 
-Kotlin, Android Studio, RecyclerView y ConstraintLayout. Funciona desde Android 7.1.
+Kotlin, SQLite, RecyclerView y Material Design 3. Pruebas con JUnit y Espresso. Funciona desde Android 7.1.
 
 ## Cómo está organizada
 
-- `MainActivity`: la lista de notas y el botón de añadir
-- `AddNotaActivity`: el formulario de una nota nueva
+- `MainActivity`: la lista, el buscador y las categorías
+- `EditarNotaActivity`: la pantalla para escribir una nota
+- `BaseNotas`: guarda y lee las notas en SQLite
+- `FiltroNotas`: decide qué notas se ven y en qué orden
 - `AdaptadorNotas` y `ViewHolderNota`: muestran cada nota en la lista
+- `DeslizarParaBorrar`: el gesto de borrar
 
 ## Cómo ejecutarla
 
@@ -26,6 +32,13 @@ Kotlin, Android Studio, RecyclerView y ConstraintLayout. Funciona desde Android 
 2. Espera a que termine de sincronizar Gradle.
 3. Elige un emulador o tu móvil y pulsa **Run**.
 
+## Pruebas
+
+- `app/src/test`: el buscador, los filtros y las fechas. No necesitan móvil.
+- `app/src/androidTest`: la base de datos y el uso completo de la aplicación, en un móvil o emulador. Usan una base de datos aparte, así que no tocan tus notas.
+
 ## Autor
 
-Oussama Rajil
+Oussama Rajil. El diseño y parte del código están hechos con ayuda de Claude, una herramienta de IA.
+
+La letra es [Funnel](https://github.com/Dicotype/Funnel), con licencia SIL Open Font (`licencias/Funnel-OFL.txt`).
