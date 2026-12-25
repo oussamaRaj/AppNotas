@@ -41,6 +41,6 @@ Kotlin, SQLite, RecyclerView y Material Design 3. Pruebas con JUnit y Espresso. 
 
 ## Autor
 
-Oussama Rajil. El diseño y parte del código están hechos con ayuda de Claude, una herramienta de IA.
+Oussama Rajil.
 
 La letra es [Funnel](https://github.com/Dicotype/Funnel), con licencia SIL Open Font (`licencias/Funnel-OFL.txt`).
